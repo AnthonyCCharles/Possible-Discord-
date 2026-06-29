@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary:    #313338;
+  --bg-secondary:  #2b2d31;
+  --bg-tertiary:   #1e1f22;
+  --bg-elevated:   #383a40;
+  --bg-modifier:   rgba(4,4,5,0.07);
+  --blurple:       #5865F2;
+  --blurple-hover: #4752c4;
+  --text-normal:   #dbdee1;
+  --text-muted:    #b5bac1;
+  --text-dim:      #80848e;
+  --border-subtle: rgba(255,255,255,0.06);
+  --green:         #23a559;
+  --channel-hover: rgba(255,255,255,0.06);
+  --channel-active: rgba(255,255,255,0.1);
+  --interactive-normal: #b5bac1;
+  --interactive-hover:  #dbdee1;
+  --interactive-active: #fff;
+}
+
+body {
+  font-family: 'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: var(--bg-tertiary);
+  color: var(--text-normal);
+  overflow: hidden;
+  height: 100vh;
+  font-size: 16px;
+  line-height: 1.375;
+}
+
+#root { height: 100%; }
+
+input, button, textarea { font-family: inherit; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg-tertiary); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4e5058; }

@@ -1,0 +1,137 @@
+.server-list {
+  width: 72px;
+  min-width: 72px;
+  background: var(--bg-tertiary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  gap: 8px;
+  overflow-y: auto;
+  overflow-x: visible;
+}
+
+/* Active indicator pill */
+.server-pill-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+}
+
+.server-pill-indicator {
+  position: absolute;
+  left: 0;
+  width: 4px;
+  background: #fff;
+  border-radius: 0 4px 4px 0;
+  transition: height 0.15s, opacity 0.15s;
+  pointer-events: none;
+}
+
+.server-pill-wrap:hover .server-pill-indicator {
+  height: 20px;
+  opacity: 1;
+}
+
+.server-pill-wrap.active .server-pill-indicator {
+  height: 40px;
+  opacity: 1;
+}
+
+.server-pill-wrap:not(:hover):not(.active) .server-pill-indicator {
+  height: 8px;
+  opacity: 0;
+}
+
+.server-list-home {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-radius 0.15s, background 0.15s;
+  color: var(--blurple);
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.server-list-home:hover {
+  border-radius: 16px;
+  background: var(--blurple);
+  color: #fff;
+}
+
+.server-pill {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-radius 0.15s, background 0.15s, color 0.15s;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.server-pill-wrap:hover .server-pill {
+  border-radius: 16px;
+  background: var(--blurple);
+  color: #fff;
+}
+
+.server-pill-wrap.active .server-pill {
+  border-radius: 16px;
+  background: var(--blurple);
+  color: #fff;
+}
+
+.server-icon {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.server-list-divider {
+  width: 32px;
+  height: 2px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+.server-add {
+  color: #23a559;
+  font-size: 26px;
+}
+
+.server-pill-wrap:hover .server-add {
+  background: #23a559;
+  color: #fff;
+}
+
+.server-create-form {
+  width: 48px;
+}
+
+.server-create-input {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--blurple);
+  color: var(--text-normal);
+  font-size: 11px;
+  text-align: center;
+  outline: none;
+  padding: 0 4px;
+  box-sizing: border-box;
+}
